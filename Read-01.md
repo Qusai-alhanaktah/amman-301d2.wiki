@@ -3,11 +3,12 @@
 - *Responsive: is the quick reaction and the positive one to any changes.*
 - *Adaptive: is the ease of modification in case of new purpose or situation.*
 - *Mobile: this one is different, in common you are going to build a new website for mobile user.*
-- **There is three main component of the the responsive web design:
+- **There is three main component of the the responsive web design:**
 - Flexible Layouts: This component is about building the layout using flexible grids, which are built using relative length units.
 
- These relative lengths will be used to declare grid property values such as width,margin, or padding.
-Here come the formula that give us the relative width of the target element:
+ *These relative lengths will be used to declare grid property values such as width,margin, or padding.*
+**Here come the formula that give us the relative width of the target element:**
+
 target ÷ context = result
 Media Queries: It is an extension to media types
 Flexible Media
