@@ -8,7 +8,6 @@
 
  *These relative lengths will be used to declare grid property values such as width,margin, or padding.*
 **Here come the formula that give us the relative width of the target element:**
-
-target ÷ context = result
-Media Queries: It is an extension to media types
-Flexible Media
+- target ÷ context = result
+- Media Queries: It is an extension to media types
+- Flexible Media
