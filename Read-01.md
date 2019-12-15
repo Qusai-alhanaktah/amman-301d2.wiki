@@ -1,4 +1,4 @@
-#SMACSS and Responsive Web Design
+##SMACSS and Responsive Web Design
 Is about resizing the web page automatically; hiding element, shrinking them or even enlarging them to make it for any device's screen size.
 Responsive: is the quick reaction and the positive one to any changes.
 Adaptive: is the ease of modification in case of new purpose or situation.
